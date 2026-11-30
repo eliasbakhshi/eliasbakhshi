@@ -1,5 +1,5 @@
 # 💫 About Me:
-🔭 I’m currently working on an ERP system for YLLW Factory.<br>🌱 I’m currently practicing how to be a forward-deployed software engineer.<br>👯 I’m looking to collaborate on Exciting tech projects, especially those involving cloud computing, full-stack development, or innovative solutions.<br>🤔 I’m looking for help with finding new oppotunities  to grow and contribute in tech.<br>💬 Ask me about anything tech-related or beyond.
+🔭 I’m currently working on an ERP system for YLLW Factory.<br>🌱 I’m currently practicing how to be a Forward Deployed Software Engineer.<br>👯 I’m looking to collaborate on Exciting tech projects, especially those involving cloud computing, full-stack development, or innovative solutions.<br>🤔 I’m looking for help with finding new oppotunities  to grow and contribute in tech.<br>💬 Ask me about anything tech-related or beyond.
 
 
 ## 🌐 Socials:
